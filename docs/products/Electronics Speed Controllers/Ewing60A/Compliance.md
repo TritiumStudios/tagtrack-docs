@@ -2,12 +2,12 @@
 sidebar_position: 4
 ---
 
-## NDAA Compliance Statement  
+## NDAA and BlueUAS Compliance Statement  
 
 
 The **Ewing Aerospace Ewing 60A ESC** is designed, manufactured, and supplied in compliance with applicable provisions of the **National Defense Authorization Act (NDAA)**, including **Section 889 of the FY2019 NDAA**, as amended and carried forward in subsequent NDAA authorizations. Furthermore these products comply with NDAA FY2023 Section 817 and the 2024 American Security Drone Act.
 
-The Ewing 60A ESC is fully NDAA compliant. It is not currently listed on the DIU Blue UAS Cleared List or Blue UAS Framework.
+The **Ewing Aerospace Ewing 60A ESC** is also **BlueUAS Cleared** as the drop-in replacement for the Ewing 55A ESC (EAESC55v1.0) on the BlueUAS Framework.
 
 ---
 

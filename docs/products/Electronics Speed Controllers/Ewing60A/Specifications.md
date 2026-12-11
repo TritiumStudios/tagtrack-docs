@@ -42,6 +42,6 @@ sidebar_position: 1
 | Capacitor | External low-ESR electrolytic (included) |
 | Operating Temperature | −20 °C to +110 °C (typical) |
 | Application | FPV, sUAS, high-performance multirotors |
-| Compliance | Fully NDAA compliant (not BlueUAS listed) |
+| Compliance | Fully NDAA compliant and BlueUAS |
 
 
